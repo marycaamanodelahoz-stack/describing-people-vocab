@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Describing People – Vocabulary &amp; Verb to Be</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f0ff;--card:#fff;--ink:#2b2350;--soft:#625b86;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1633;--card:#2a2450;--ink:#fff7e6;--soft:#c4bde6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a1633;--card:#2a2450;--ink:#fff7e6;--soft:#c4bde6;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Fredoka","Trebuchet MS","Segoe UI",sans-serif;font-size:16px;line-height:1.3}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.wrap{max-width:1000px;margin:0 auto;padding:14px}
+.hero{position:relative;overflow:hidden;background:#b3a5f7;border-radius:34px;padding:30px 18px 30px;text-align:center}
+.by{position:relative;display:inline-block;font-size:12px;color:#2b2350;background:rgba(255,255,255,.75);padding:3px 12px;border-radius:99px;margin-bottom:14px}
+.hero h1{position:relative;margin:0;font-size:clamp(34px,8vw,62px);line-height:1;color:#fff;font-weight:700;text-shadow:3px 3px 0 #2b2350,-1px -1px 0 #2b2350,3px -1px 0 #2b2350,-1px 3px 0 #2b2350;transform:rotate(-1.5deg)}
+.hero p{position:relative;display:inline-block;margin:16px 0 0;background:#fff;color:#2b2350;padding:7px 20px;border-radius:99px;font-weight:600;transform:rotate(1deg)}
+.hero .d{position:absolute}.hills{position:absolute;left:0;right:0;bottom:0;height:60px}
+nav{display:flex;gap:9px;overflow-x:auto;padding:16px 4px 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;color:#fff;padding:8px 18px;border-radius:99px;font-weight:600;font-size:15px;text-shadow:1px 1px 0 rgba(0,0,0,.25);box-shadow:0 4px 0 rgba(43,35,80,.28);opacity:.6;transition:transform .2s,opacity .2s}
+nav button.on{opacity:1;transform:translateY(-3px) rotate(-2deg)}
+section{background:color-mix(in srgb,var(--c) 15%,var(--bg));border-radius:34px;margin:12px 0 26px;padding:22px 18px 24px}
+section[hidden]{display:none}
+section>h2{display:inline-block;margin:0 0 4px;background:var(--c);color:#fff;font-size:clamp(22px,5vw,30px);font-weight:700;padding:8px 22px;border-radius:20px;transform:rotate(-1.2deg);text-shadow:2px 2px 0 rgba(0,0,0,.22);box-shadow:0 5px 0 rgba(43,35,80,.3)}
+.sub{margin:6px 6px 14px;color:var(--soft);font-weight:500}
+h3{display:inline-block;margin:18px 0 12px;font-size:19px;font-weight:700;background:color-mix(in srgb,var(--c) 35%,var(--card));padding:4px 16px;border-radius:99px}
+.hint{background:var(--card);border-radius:22px;padding:12px 18px;margin:8px 0 14px;font-weight:500;box-shadow:0 5px 0 color-mix(in srgb,var(--c) 55%,transparent)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.card{height:250px;perspective:900px;cursor:pointer;transition:transform .25s cubic-bezier(.3,1.6,.5,1);-webkit-tap-highlight-color:transparent}
+.card:hover{transform:translateY(-4px) rotate(-1deg)}
+.inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.4,1.4,.5,1);transform-style:preserve-3d}
+.card.flip .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:26px;padding:12px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--card);box-shadow:0 6px 0 color-mix(in srgb,var(--c) 55%,transparent)}
+.back{transform:rotateY(180deg);background:color-mix(in srgb,var(--c) 22%,var(--card))}
+.ic{width:84px;height:84px;border-radius:50%;background:#fffdf6;display:flex;align-items:center;justify-content:center}
+.ic svg{width:72px;height:72px}
+.face b{font-size:20px;font-weight:700}
+.face span{color:var(--soft);font-size:14px;font-weight:500}
+.ex{font-size:19px;font-weight:600;margin:0}.exs{margin:0;color:var(--soft);font-size:14px}
+.tap{font-size:11px;color:var(--soft);opacity:.8}
+.au{display:flex;gap:8px;margin-top:6px;justify-content:center}
+.ab{width:38px;height:38px;border-radius:50%;background:#fff;box-shadow:0 3px 0 rgba(43,35,80,.3);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.ab:active,.ab.pl{transform:scale(.85)}.ab.slow{background:#c9f2c7}
+.ab svg{width:24px;height:24px}
+.tile{background:var(--card);border-radius:26px;padding:14px 16px;box-shadow:0 6px 0 color-mix(in srgb,var(--c) 55%,transparent)}
+.tiles{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tile h4{margin:0 0 6px;font-size:22px;color:var(--c)}
+.tile p{margin:4px 0;font-weight:500}.tile small{color:var(--soft);font-size:14px}
+.tile .pr{display:flex;justify-content:space-between;gap:8px;padding:5px 0}
+.tile .pr span{color:var(--soft);font-size:14px;text-align:right}
+.tile .eg{margin-top:8px;padding-top:8px;background:none}
+mark{background:var(--c);color:#fff;border-radius:8px;padding:0 6px}
+.mcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mcols>div{display:grid;gap:10px;align-content:start}
+.mb,.ob,.wc{background:var(--card);padding:10px 14px;border-radius:18px;font-weight:600;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 55%,transparent);transition:transform .15s}
+.mb.sel{background:#ffe58a;color:#2b2350;transform:scale(1.05)}
+.mb.ok,.ob.ok{background:#3cc47c;color:#fff;box-shadow:0 4px 0 #1f8a54}
+.ob.bad{background:#ff7a6b;color:#fff;box-shadow:0 4px 0 #c0402f}
+.mb:active,.ob:active,.wc:active{transform:translateY(3px);box-shadow:none}
+.qb{background:var(--card);border-radius:24px;padding:14px 16px;margin:0 0 14px;box-shadow:0 5px 0 color-mix(in srgb,var(--c) 55%,transparent)}
+.qt{margin:0 0 4px;font-size:19px;font-weight:600}.qb small{display:block;color:var(--soft);margin-bottom:6px}
+.opts,.bank,.ans{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ans{min-height:48px;background:color-mix(in srgb,var(--c) 14%,var(--card));border-radius:18px;padding:6px}
+.ans .wc{background:#ffe58a;color:#2b2350}
+.qb.okq .ans{background:#bff0d3}
+.score{font-weight:700;font-size:18px;margin:10px 4px}
+.next,.rs{background:var(--c);color:#fff;padding:10px 22px;border-radius:99px;font-weight:700;box-shadow:0 5px 0 rgba(43,35,80,.3);margin:8px 8px 0 0}
+.rs{background:var(--card);color:var(--ink)}
+textarea{width:100%;min-height:130px;border:0;border-radius:22px;padding:14px;font:inherit;font-size:17px;background:var(--card);color:var(--ink);box-shadow:0 5px 0 color-mix(in srgb,var(--c) 55%,transparent);resize:vertical}
+textarea:focus{outline:3px solid color-mix(in srgb,var(--c) 60%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chk{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:18px;padding:8px 14px;margin:8px 0;font-weight:500}
+.chk input{width:20px;height:20px;accent-color:var(--c)}
+.shk{animation:shk .4s}.pre{opacity:0}.in{animation:enter .65s cubic-bezier(.3,1.5,.5,1) backwards}
+.pulse{animation:pulse .5s}
+@keyframes shk{20%{transform:translateX(-7px)}50%{transform:translateX(7px)}80%{transform:translateX(-4px)}}
+@keyframes enter{from{opacity:0;transform:translateY(28px) scale(.8) rotate(-3deg)}60%{transform:translateY(-6px) scale(1.04)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pre{opacity:1}}
+
+.gate{position:fixed;inset:0;z-index:200;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:16px}
+.gcard{background:var(--card);border-radius:34px;padding:28px 22px;max-width:440px;width:100%;text-align:center;box-shadow:0 8px 0 color-mix(in srgb,var(--c) 55%,transparent)}
+.gcard h2{margin:6px 0 8px;font-size:28px}.gemo{font-size:56px;line-height:1}
+#gname{width:100%;font:inherit;font-size:19px;padding:12px 16px;border-radius:18px;border:3px solid color-mix(in srgb,var(--c) 40%,transparent);background:var(--bg);color:var(--ink);text-align:center;margin-top:10px}
+.gerr{color:#d6453a;font-weight:600;min-height:20px;margin:6px 0}
+.who{text-align:center;margin-top:12px;font-weight:600;color:var(--soft)}
+.crowd{position:relative;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.bub{width:64px;height:64px;border-radius:50%;background:#fffdf6;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 rgba(43,35,80,.25);animation:bob 2.2s ease-in-out infinite}
+.bub svg{width:54px;height:54px}
+.sp{position:absolute;font-size:28px;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
+.ic .em{font-size:54px;line-height:1;color:inherit;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.bk{background:#8d86a8}
+.next[disabled]{opacity:.55;cursor:not-allowed;box-shadow:none}
+nav button:disabled{opacity:.28;cursor:not-allowed}
+.hint small{color:var(--soft)}
+.warn{background:#fff3c4;color:#4a3b00;border-radius:22px;padding:12px 18px;margin:8px 0 14px;font-weight:600;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}
+.chp{display:inline-block;background:color-mix(in srgb,var(--c) 22%,var(--card));padding:8px 14px;border-radius:18px;font-weight:600;border:2px dashed color-mix(in srgb,var(--c) 60%,transparent);cursor:default;user-select:none}
+.xo{padding:6px 12px;border-radius:14px;font-weight:600;margin:6px 0}.xo.no{background:#ffd9d4;color:#7a1f14}.xo.yes{background:#c9f2d9;color:#14532d}
+.rep{white-space:pre-wrap;background:var(--card);border-radius:18px;padding:12px;font-size:13px;max-height:260px;overflow:auto;display:none}
+footer{text-align:center;color:var(--soft);font-size:13px;margin:22px 0 12px}
+</style>
+</head>
+<body>
+<div id="gate" class="gate" style="--c:#9b8cf0"><div class="gcard"><div class="gemo">👋</div><h2>Welcome! · ¡Bienvenido(a)!</h2><p>Write your <b>full name</b> to start.<br><small>Escribe tu <b>nombre completo</b> (nombre y apellido) para empezar. Así tu profe sabe quién completó las actividades.</small></p><input id="gname" autocomplete="name" placeholder="Full name · Nombre completo"><p class="gerr" id="gerr"></p><button class="next" id="gbtn">Start · Empezar →</button></div></div>
+<div class="wrap">
+<div class="hero" id="hero"><div class="by">Created by María del Rosario Caamaño de la Hoz</div><br><h1>Describing<br>People</h1><p>Vocabulary &amp; Verb to Be · Vocabulario y verbo to be</p></div>
+<div class="who" id="who"></div><nav id="nav"></nav>
+<main id="main"></main>
+<footer>English 1 · Created by María del Rosario Caamaño de la Hoz</footer>
+</div>
+<script>
+const O='stroke="#2b2350" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"',D='#2b2350',SK='#ffd9b3';
+const svg=b=>`<svg viewBox="0 0 64 64" ${O}>${b}</svg>`;
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const P=(d,f)=>`<path d="${d}" fill="${f}"/>`;
+const Ci=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const L=(d,s)=>`<path d="${d}" fill="none"${s?` stroke="${s}"`:''}/>`;
+const TX=(x,y,t,s,f=D)=>`<text x="${x}" y="${y}" font-size="${s}" font-weight="700" text-anchor="middle" fill="${f}" stroke="none" font-family="Fredoka,sans-serif">${t}</text>`;
+const heart=(x,y,f='#e53935')=>P(`M${x} ${y+4}L${x-4} ${y}Q${x-5} ${y-4} ${x-2} ${y-4}Q${x} ${y-4} ${x} ${y-2}Q${x} ${y-4} ${x+2} ${y-4}Q${x+5} ${y-4} ${x+4} ${y}Z`,f);
+const star=(x,y,f='#ffd54f')=>P(`M${x} ${y-5}L${x+1.6} ${y-1.6}L${x+5} ${y-1.2}L${x+2.4} ${y+1.3}L${x+3.2} ${y+5}L${x} ${y+3}L${x-3.2} ${y+5}L${x-2.4} ${y+1.3}L${x-5} ${y-1.2}L${x-1.6} ${y-1.6}Z`,f);
+const dots=Ci(24,32,1.6,D)+Ci(40,32,1.6,D);
+const EY={n:dots,h:L("M20 33Q24 27 28 33M36 33Q40 27 44 33"),s:dots+L("M19 25L28 28M45 25L36 28"),a:dots+L("M19 26L28 30M45 26L36 30"),w:dots+L("M19 29L28 25M45 29L36 25"),t:L("M20 31Q24 35 28 31M36 31Q40 35 44 31"),z:L("M20 32H28M36 32H44"),b:Ci(24,32,5,'#fff')+Ci(40,32,5,'#fff')+Ci(24,32,1.5,D)+Ci(40,32,1.5,D),c:Ci(24,32,5,'#fff')+Ci(40,32,5,'#fff')+Ci(26.5,32,1.5,D)+Ci(37.5,32,1.5,D),d:Ci(24,37,1.6,D)+Ci(40,37,1.6,D),l:heart(24,32)+heart(40,32),g:dots+Ci(24,32,7,'none')+Ci(40,32,7,'none')+L("M31 32H33"),k:R(15,27,15,10,D,4)+R(34,27,15,10,D,4)+L("M30 31H34")};
+const MO={sm:L("M23 42Q32 51 41 42"),bg:P("M22 41Q32 56 42 41Z",'#fff'),sd:L("M25 49Q32 42 39 49"),fl:L("M26 46H38"),o:Ci(32,46,4,'#7b1e3a'),tg:L("M23 42Q32 51 41 42")+P("M29 47V53Q32 56 35 53V47Z",'#ff6f91'),gr:P("M22 41Q32 54 42 41Z",'#fff'),sk:L("M25 45Q33 48 41 42"),yw:Ci(32,47,6,'#7b1e3a')};
+const f=(e,m,x='',b='',s=SK)=>b+Ci(32,34,22,s)+EY[e]+MO[m]+x;
+const CH=Ci(17,41,3,'#ff9aa2')+Ci(47,41,3,'#ff9aa2');
+const drop=(x,y,c='#42a5f5')=>P(`M${x} ${y}Q${x-3.5} ${y+6} ${x} ${y+8}Q${x+3.5} ${y+6} ${x} ${y}Z`,c);
+const hs=c=>P("M11 30Q10 8 32 9Q54 8 53 30Q44 18 32 20Q20 18 11 30Z",c);
+const hl=c=>P("M9 36Q6 6 32 7Q58 6 55 36V60H45V38H19V60H9Z",c);
+const fig=(H,w,c)=>{const hr=Math.min(8,H*.17),hy=60-H+hr,by=hy+hr-1,ty=60-H*.33;return R(32-w/2,by,w,ty-by+4,c,3)+R(32-w/2+1,ty,w/2-1,60-ty,'#455a64',2)+R(32,ty,w/2-1,60-ty,'#455a64',2)+Ci(32,hy,hr,SK)};
+const db=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})">${R(0,6,6,16,'#546e7a',2)+R(6,2,6,24,'#546e7a',2)+R(12,12,28,4,'#90a4ae',1)+R(40,2,6,24,'#546e7a',2)+R(46,6,6,16,'#546e7a',2)}</g>`;
+const I={
+tall:fig(54,12,'#42a5f5')+L("M56 6V58M52 12L56 6L60 12"),
+short:fig(28,14,'#ef5350')+L("M56 32V58M52 38L56 32L60 38"),
+pretty:f('h','sm',Ci(14,16,5,'#ff8fb1')+Ci(14,16,2,'#ffd54f')+CH,hl('#8d5a3b')),
+ugly:f('c','sd',P("M14 20L18 4L28 14Z",'#7cb342')+P("M50 20L46 4L36 14Z",'#7cb342')+P("M28 49V54L32 50L36 54V49",'#fff'),'', '#9ccc65'),
+old:f('g','sm',L("M18 24H24M40 24H46M16 40H19M48 40H45"),hs('#e0e0e0')),
+young:f('b','sm',CH,Ci(9,30,7,'#8d5a3b')+Ci(55,30,7,'#8d5a3b')),
+'middle-aged':f('n','sm',hs('#8d7a6a')+L("M17 31L13 30M47 31L51 30")),
+strong:db(6,12,1)+L("M16 8L22 2M48 8L42 2"),
+weak:`<g transform="translate(14,0) scale(.62)">${f('s','sd',drop(50,14))}</g>`+db(20,42,.45),
+chubby:fig(40,28,'#ffa726'),thin:fig(50,7,'#7e57c2'),
+'short hair':f('n','sm','',''),'long hair':f('n','sm','','' ),
+mustache:f('n','sm',P("M20 40Q26 35 32 40Q38 35 44 40Q38 46 32 42Q26 46 20 40Z",'#5d4037')),
+beard:f('n','sm',P("M12 38Q12 62 32 62Q52 62 52 38Q44 52 32 52Q20 52 12 38Z",'#5d4037')),
+friendly:f('n','sm',CH+L("M52 8L58 4M54 14L60 12")),
+unfriendly:f('a','fl',L("M46 52L58 56")),
+quiet:f('n','fl',R(29,40,6,18,SK,3)),
+talkative:f('n','o',P("M42 4H60V16H54L50 20V16H42Z",'#fff')+Ci(47,10,1,D)+Ci(51,10,1,D)+Ci(55,10,1,D)),
+shy:f('d','sm',Ci(17,41,4,'#ff7f90')+Ci(47,41,4,'#ff7f90')+drop(50,14)),
+creative:f('h','sm',Ci(32,8,6,'#ffd54f')+R(29,13,6,4,'#90a4ae',1)),
+funny:f('h','tg',drop(15,38)+drop(49,38)),
+brave:f('n','gr',R(11,21,42,6,'#e53935',2)+star(32,24,'#ffd54f')),
+nice:f('h','sm',CH+heart(32,9)),
+smart:f('g','sm','',hs('#5d4037')),
+cheerful:f('h','bg',CH+star(12,12)+star(52,10)),
+silly:f('c','tg'),
+stubborn:f('a','fl',L("M48 12L52 8M52 16L57 16M48 8L47 3")),
+naughty:f('a','sk','',P("M14 22L18 4L28 14Z",'#e53935')+P("M50 22L46 4L36 14Z",'#e53935')),
+elegant:f('n','sm',R(20,2,24,12,'#37474f',2)+R(13,13,38,4,'#37474f',2)),
+attractive:f('l','sm',star(12,12)+star(52,10)),
+outgoing:f('h','bg',P("M40 2H62V14H54L50 18V14H40Z",'#fff')+TX(51,11,'Hi!',8)),
+confident:f('k','sk',star(52,10)),
+patient:f('n','sm',P("M44 4H58L51 14L58 24H44L51 14Z",'#ffd54f')),
+happy:f('h','bg',CH),
+sad:f('s','sd',drop(18,40)),
+worried:f('w','sd',drop(52,14)),
+annoyed:f('a','fl',L("M50 8L54 4M54 12L58 12")),
+starving:f('b','yw',drop(40,52,'#81d4fa')),
+excited:f('b','bg',star(12,12)+star(52,10)+CH),
+tired:f('t','sd',L("M19 36Q24 39 29 36M35 36Q40 39 45 36")),
+sleepy:f('z','yw',TX(52,14,'Z',12)+TX(58,6,'z',9))};
+I['short hair']=f('n','sm',hs('#5d4037'));
+I['long hair']=f('n','sm',P("M16 28Q22 16 32 20Q42 16 48 28Q40 22 32 24Q24 22 16 28Z",'#5d4037'),hl('#5d4037'));
+const V=[["Physical Appearance","Apariencia física","#ee7a9b",[
+["tall","Tall","Alto(a)","My brother is tall.","Mi hermano es alto."],["short","Short","Bajo(a)","Camila is short.","Camila es baja."],["pretty","Pretty","Bonito(a)","The dress is pretty.","El vestido es bonito."],["ugly","Ugly","Feo(a)","The monster is ugly.","El monstruo es feo."],["old","Old","Viejo(a)","My grandfather is old.","Mi abuelo es viejo."],["young","Young","Joven","My cousin is young.","Mi primo es joven."],["middle-aged","Middle-aged","De mediana edad","My uncle is middle-aged.","Mi tío es de mediana edad."],["strong","Strong","Fuerte","He is very strong.","Él es muy fuerte."],["weak","Weak","Débil","I am weak today.","Hoy estoy débil."],["chubby","Chubby","Rellenito(a)","My dog is a little chubby.","Mi perro está un poco rellenito."],["thin","Thin","Delgado(a)","My sister is thin.","Mi hermana es delgada."],["short hair","Short hair","Cabello corto","Mario has short hair.","Mario tiene el cabello corto."],["long hair","Long hair","Cabello largo","Valentina has long hair.","Valentina tiene el cabello largo."],["mustache","Mustache","Bigote","My uncle has a mustache.","Mi tío tiene bigote."],["beard","Beard","Barba","My dad has a beard.","Mi papá tiene barba."]]],
+["Personality Traits","Rasgos de personalidad","#4aa8e6",[
+["friendly","Friendly","Amigable","She is friendly.","Ella es amigable."],["unfriendly","Unfriendly","Poco amigable","The neighbor is unfriendly.","El vecino es poco amigable."],["quiet","Quiet","Callado(a)","He is quiet in class.","Él es callado en clase."],["talkative","Talkative","Hablador(a)","My brother is talkative.","Mi hermano es hablador."],["shy","Shy","Tímido(a)","Sofía is shy.","Sofía es tímida."],["creative","Creative","Creativo(a)","Juan is creative.","Juan es creativo."],["funny","Funny","Gracioso(a)","My best friend is funny.","Mi mejor amigo es gracioso."],["brave","Brave","Valiente","Firemen are brave.","Los bomberos son valientes."],["nice","Nice","Amable","My teacher is nice.","Mi profesora es amable."],["smart","Smart","Inteligente","María is smart.","María es inteligente."],["cheerful","Cheerful","Alegre","She is always cheerful.","Ella siempre es alegre."],["silly","Silly","Tonto(a) / Bobo(a)","My cousin is silly.","Mi primo es bobo."],["stubborn","Stubborn","Terco(a)","My sister is stubborn.","Mi hermana es terca."],["naughty","Naughty","Travieso(a)","The kids are naughty.","Los niños son traviesos."],["elegant","Elegant","Elegante","She is elegant.","Ella es elegante."],["attractive","Attractive","Atractivo(a)","He is attractive.","Él es atractivo."],["outgoing","Outgoing","Extrovertido(a)","My cousin is outgoing.","Mi primo es extrovertido."],["confident","Confident","Seguro(a) de sí mismo(a)","The speaker is confident.","El orador es seguro de sí mismo."],["patient","Patient","Paciente","My mom is very patient.","Mi mamá es muy paciente."]]],
+["Feelings","Sentimientos","#f2a14a",[
+["happy","Happy","Feliz","I am happy today.","Hoy estoy feliz."],["sad","Sad","Triste","He is sad.","Él está triste."],["worried","Worried","Preocupado(a)","She is worried about the exam.","Ella está preocupada por el examen."],["annoyed","Annoyed","Molesto(a)","I am a little annoyed.","Estoy un poco molesto(a)."],["starving","Starving","Muerto(a) de hambre","I am starving!","¡Me muero de hambre!"],["excited","Excited","Emocionado(a)","We are excited about the trip.","Estamos emocionados por el viaje."],["tired","Tired","Cansado(a)","He is tired after class.","Él está cansado después de clase."],["sleepy","Sleepy","Con sueño","The baby is sleepy.","El bebé tiene sueño."]]]];
+const SPK='<svg viewBox="0 0 24 24" '+O+'><path d="M3 9v6h4l5 4V5L7 9Z" fill="#ffd54f"/><path d="M15 9Q18 12 15 15M18 6Q23 12 18 18" fill="none"/></svg>';
+const TUR='<svg viewBox="0 0 32 24" '+O+'><path d="M5 19Q5 5 16 5Q27 5 27 19Z" fill="#43a047"/><path d="M11 19L13 8M21 19L19 8M8 13H24" fill="none"/><circle cx="29" cy="14" r="3.5" fill="#9ccc65"/><rect x="8" y="19" width="4" height="4" rx="1" fill="#9ccc65"/><rect x="20" y="19" width="4" height="4" rx="1" fill="#9ccc65"/></svg>';
+const ab=t=>`<button class="ab" data-t="${t}" data-r="1" aria-label="Listen">${SPK}</button><button class="ab slow" data-t="${t}" data-r=".55" aria-label="Listen slowly">${TUR}</button>`;
+const sh=a=>{let b=[...a];do{b.sort(()=>Math.random()-.5)}while(b.length>2&&b.join()===a.join());return b};
+// voice
+if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
+const pick=()=>{const sc=v=>(/natural|neural|online/i.test(v.name)?50:0)+(/google us english|samantha|ava|allison|jenny|aria|serena|karen|moira|zira/i.test(v.name)?30:0)+(/en[-_]US/i.test(v.lang)?10:0)+(v.localService?0:5);return speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang)).sort((a,b)=>sc(b)-sc(a))[0]};
+const say=(t,r)=>{if(!('speechSynthesis' in window))return;const u=new SpeechSynthesisUtterance(t.replace(/-/g,' ')),v=pick();u.lang='en-US';if(v){u.voice=v;u.lang=v.lang}u.rate=r;u.pitch=1;speechSynthesis.cancel();speechSynthesis.speak(u)};
+// fx
+const burst=(x,y,n=12)=>{const cs=['#ee7a9b','#4aa8e6','#9b8cf0','#f2b84b','#3fb08a','#e8776a'];for(let i=0;i<n;i++){const p=document.createElement('i'),s=7+Math.random()*7;p.style.cssText=`position:fixed;left:${x}px;top:${y}px;width:${s}px;height:${s}px;background:${cs[i%6]};border-radius:${i%2?'50%':'3px'};pointer-events:none;z-index:99`;document.body.appendChild(p);const a=i/n*2*Math.PI+Math.random()*.5,d=50+Math.random()*50;p.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d-20}px)) scale(.2) rotate(240deg)`,opacity:0}],{duration:650,easing:'cubic-bezier(.2,.8,.4,1)'}).onfinish=()=>p.remove()}};
+const bEl=el=>{const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2)};
+const shake=el=>{el.classList.remove('shk');void el.offsetWidth;el.classList.add('shk')};
+// vocab
+const hv=['short hair','long hair','mustache','beard'];
+const HV=V[0][3].filter(w=>hv.includes(w[0]));V[0][3]=V[0][3].filter(w=>!hv.includes(w[0]));
+HV.push(["glasses","Glasses","Gafas","I have glasses.","Tengo gafas."]);
+const EM={naughty:'😈',silly:'🤪',sleepy:'😴',starving:'🤤',excited:'🤩',tired:'😩',annoyed:'😒',worried:'😟',sad:'😢',happy:'😄',shy:'😳',funny:'😂',cheerful:'😊',confident:'😎',strong:'💪',brave:'🦸',old:'👴',beard:'🧔',nice:'🥰',smart:'🤓',quiet:'🤫',talkative:'🗣️',attractive:'😍',elegant:'🎩',friendly:'🤗',creative:'🎨',patient:'⏳',stubborn:'😤',outgoing:'🥳',glasses:'👓'};
+const vg=g=>`<div style="--c:${g[2]}"><h3>${g[0]} · ${g[1]}</h3><div class="grid">${g[3].map(w=>`<div class="card"><div class="inner"><div class="face front"><div class="ic">${EM[w[0]]?`<span class="em">${EM[w[0]]}</span>`:svg(I[w[0]])}</div><b>${w[1]}</b><span>${w[2]}</span><div class="au">${ab(w[1])}</div><i class="tap">tap to flip · toca para voltear</i></div><div class="face back"><p class="ex">${w[3]}</p><p class="exs">${w[4]}</p><div class="au">${ab(w[3])}</div><i class="tap">tap to flip back</i></div></div></div>`).join('')}</div></div>`;
+const haveBox=`<div class="tile" style="--c:#e8776a;margin-top:18px"><h4>⚠️ Be careful! HAVE no es AM / IS / ARE</h4>
+<p>Recuerda que <b>HAVE</b> significa <b>TENER</b>. Se usa de la siguiente manera: <mark>I have</mark>, <mark>you have</mark>, <mark>we have</mark>, <mark>they have</mark>. Con los demás se utiliza <mark>HAS</mark>.</p>
+<div class="pr"><b>I have · You have</b><span>yo tengo · tú tienes</span></div>
+<div class="pr"><b>We have · They have</b><span>tenemos · tienen</span></div>
+<div class="pr"><b>He has · She has · It has</b><span>él / ella tiene</span></div>
+<p><b>Have</b> y <b>has</b> significan lo mismo: <b>TENER</b>. Solo que con los pronombres <b>he, she, it</b> se dice <mark>HAS</mark>.</p>
+<p><b>¡OJO!</b> NO PODEMOS USAR EL VERBO <b>TO BE</b> Y EL <b>HAVE</b> AL MISMO TIEMPO. Es decir, es incorrecto decir:</p>
+<p class="xo no">❌ I AM HAVE long hair. (estás diciendo entonces «yo soy tengo»)</p><p class="xo no">❌ She IS HAS a beard.</p>
+<p>Lo correcto es decir:</p>
+<p class="xo yes">✅ I AM tall. → si quieres decir «yo soy»</p><p class="xo yes">✅ I HAVE long hair. → si quieres decir «yo tengo»</p><p class="xo yes">✅ She HAS a beard. · Ella tiene barba.</p>
+<p>Y lo mismo con los demás pronombres.</p></div>`;
+const vocab=`<div class="hint" style="--c:#9b8cf0"><b>🙋 TO BE</b> · Lo que puedes <mark>SER o ESTAR</mark> · what you can <b>be</b><br><small>Se usa con <b>am / is / are</b>: I <b>am</b> tall. She <b>is</b> shy.</small></div>`+V.map(vg).join('')+`<div class="hint" style="--c:#e8776a;margin-top:26px"><b>🎒 TO HAVE</b> · Lo que puedes <mark>TENER</mark> · what you can <b>have</b><br><small>Se usa con <b>have / has</b>: I <b>have</b> glasses. He <b>has</b> a beard.</small></div>`+vg(["Physical Features","Rasgos físicos","#e8776a",HV])+haveBox;
+const pr=(en,es,h)=>`<div class="pr"><b>${en}</b><span>${es}</span></div>`;
+const eg=(en,es)=>`<div class="eg"><p><b>${en}</b></p><small>${es}</small><div class="au" style="justify-content:flex-start">${ab(en)}</div></div>`;
+const tobe=`<div class="hint">El verbo <mark>to be</mark> significa <b>SER</b> o <b>ESTAR</b>. Lo usamos para decir cómo es o cómo está una persona: su profesión, edad, apariencia, personalidad y sentimientos.<br><small>Estructura: <b>Persona + am / is / are + descripción</b> → She <b>is</b> friendly. (Ella es amigable.)</small></div>
+<h3>Personal pronouns · Pronombres personales</h3>
+<div class="tiles">
+<div class="tile" style="--c:#ee7a9b"><h4>I → am</h4>${pr('I','yo')}${eg('I am tall.','Yo soy alto(a).')}</div>
+<div class="tile" style="--c:#4aa8e6"><h4>he / she / it → is</h4>${pr('he','él')}${pr('she','ella')}${pr('it','eso (cosas y animales)')}${eg('She is friendly.','Ella es amigable.')}</div>
+<div class="tile" style="--c:#3fb08a"><h4>you / we / they → are</h4>${pr('you','tú / usted / ustedes')}${pr('we','nosotros(as)')}${pr('they','ellos / ellas')}${eg('They are happy.','Ellos están felices.')}</div></div>
+<div class="hint" style="margin-top:16px">Con <b>I</b> → <mark>AM</mark>. Con <b>she, he, it</b> → <mark>IS</mark>.<br>Cuando son varias personas: <b>you, we, they</b> → <mark>ARE</mark>.<br><small>Mi mamá = she → <b>is</b> · Mi mamá y mi papá = they → <b>are</b>.</small></div>
+<h3>What do we describe? · ¿Qué describimos?</h3>
+<div class="tiles">
+<div class="tile" style="--c:#9b8cf0"><h4>Job</h4><small>Profesión</small>${eg('I am a teacher.','Soy profesor(a).')}</div>
+<div class="tile" style="--c:#ee7a9b"><h4>Age</h4><small>Edad (en inglés usamos to be, no tener)</small>${eg('She is 20 years old.','Ella tiene 20 años.')}</div>
+<div class="tile" style="--c:#4aa8e6"><h4>Appearance &amp; personality</h4><small>Apariencia y personalidad</small>${eg('He is tall and funny.','Él es alto y gracioso.')}</div>
+<div class="tile" style="--c:#f2a14a"><h4>Feelings</h4><small>Sentimientos</small>${eg('We are tired.','Estamos cansados.')}</div></div>
+<div class="hint" style="margin-top:16px;--c:#e8776a">⚠️ <b>am / is / are</b> y <b>have / has</b> NO se mezclan. ❌ I am have… · ✅ I am tall. ✅ I have long hair.<br><small>Para ser, estar → am/is/are. Para tener → have/has (con he, she, it: <b>has</b>).</small></div>`;
+const ex=(id,t,es)=>`<div class="hint"><b>${t}</b><br><small>${es}</small></div><div id="${id}"></div><button class="rs" data-r="${id}">Try again · Otra vez</button>`;
+const nxb=i=>`<button class="next" data-n="${i}">Next · Siguiente →</button>`;
+const writing=`<div class="hint">Write about <b>yourself</b> and about <b>a family member or a friend</b>. Use <mark>am / is / are</mark> and at least <b>5 words</b> from the vocabulary.<br><small>Escribe sobre ti y sobre un familiar o amigo. Usa am / is / are y mínimo 5 palabras del vocabulario. Recuerda: <b>am / is / are</b> = cómo eres · <b>have / has</b> = lo que tienes.</small></div>
+<div class="warn" id="aw"><span>👀 Tu profe puede ver cuántas veces sales de esta página mientras escribes. · Your teacher can see how many times you leave this page.</span><b>Salidas · Times away: <span id="awn">0</span></b><small id="pn"></small></div>
+<h3>Starters · Para empezar</h3><div class="hint" style="--c:#e8776a"><b>Write your name, where you are from, how old you are, where you live and what you do</b> (a qué te dedicas).<br><small>Example: <b>I am a medicine student.</b> · Puedes escribir lo que estudias en español si no sabes decirlo en inglés. Después, descríbete (describe yourself).</small></div><div class="sub" style="margin-top:0">Son solo una guía: escríbelos tú. · They are only a guide: type them yourself.</div><div class="chips">${["I am …","I am … years old.","I am very …","I have …","My friend is …","My mother is …","He is …","She is …","They are …"].map(s=>`<span class="chp">${s}</span>`).join('')}</div>
+<h3>1. About me</h3><textarea id="w1" placeholder="I am … I am … years old. I am …"></textarea>
+<h3>2. About my family member or friend</h3><textarea id="w2" placeholder="My … is … He/She is …"></textarea>
+<p class="score" id="wc"></p>
+<button class="rs" id="lis">Listen · Escuchar</button><button class="rs" id="cop">Copy my text · Copiar</button>
+<h3>Report for my teacher · Reporte para mi profe</h3><div class="hint"><small>Cuando termines, descarga el reporte y envíaselo a tu profe. · When you finish, download the report and send it to your teacher.</small></div>
+<button class="rs" id="rdl">Download · Descargar .txt</button><pre class="rep" id="rep"></pre>`;
+const secs=[["vocab","Vocab","1. Vocabulary","Vocabulario · Tap a card to see an example · Toca una tarjeta para ver un ejemplo","#ee7a9b",vocab],
+["tobe","Verb to be","2. Verb to Be","Ser o estar · Aprende cuándo usar am, is y are","#9b8cf0",tobe],
+["e1","Ex. 1","Exercise 1 · Pronouns","","#3fb08a",ex('m1','Match each name with the correct pronoun.','Toca un nombre y luego el pronombre que le corresponde.')],
+["e2","Ex. 2","Exercise 2 · Am, is or are?","","#4aa8e6",ex('m2','Choose the correct answer.','Selecciona la respuesta correcta.')],
+["e3","Ex. 3","Exercise 3 · English – Español","","#ee7a9b",ex('m3','Match the English word with its Spanish meaning.','Une cada palabra en inglés con su significado en español.')],
+["e4","Ex. 4","Exercise 4 · Order the words","","#f2a14a",ex('m4','Put the words in the correct order.','Toca las palabras para formar la oración. Toca una palabra de tu respuesta para quitarla.')],
+["e5","Ex. 5","Exercise 5 · Best word","","#9b8cf0",ex('m5','Read and choose the best word.','Lee y escoge la mejor palabra.')],
+["write","Writing","Writing · Describe people","","#e8776a",writing]];
+const nav=document.getElementById('nav'),main=document.getElementById('main');
+nav.innerHTML=secs.map((s,i)=>`<button data-s="${i}" style="background:${s[4]}">${s[1]}</button>`).join('');
+main.innerHTML=secs.map((s,i)=>`<section id="${s[0]}" style="--c:${s[4]}" hidden><h2>${s[2]}</h2><div class="sub">${s[3]}</div>${s[5]}${i>0?'<button class="rs bk" data-b="1">← Go back · Regresar</button>':''}${i<secs.length-1?nxb(i):''}</section>`).join('');
+const go=i=>{if(i>reach())return;[...main.children].forEach((x,j)=>x.hidden=j!==i);[...nav.children].forEach((b,j)=>b.classList.toggle('on',j===i));nav.children[i].scrollIntoView({inline:'center',block:'nearest'});window.scrollTo({top:nav.offsetTop-10,behavior:'smooth'});cur=i;if(window.speechSynthesis)speechSynthesis.cancel()};
+let cur=0;nav.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.s)};
+main.addEventListener('click',e=>{if(e.target.closest('.next'))go(cur+1);else if(e.target.closest('.bk'))go(cur-1)});
+// exercises
+const eng={},mis={},passed={};
+const exId=i=>i>=2&&i<=6?'m'+(i-1):null;
+const reach=()=>{for(let i=0;i<secs.length;i++){const e=exId(i);if(e&&!passed[e])return i}return secs.length-1};
+const refresh=()=>{const r=reach();[...nav.children].forEach((b,j)=>b.disabled=j>r);document.querySelectorAll('.next[data-n]').forEach(b=>{const lk=+b.dataset.n+1>r;b.disabled=lk;b.textContent=lk?'🔒 Termina el ejercicio · Finish the exercise':'Next · Siguiente →'})};
+const markPass=id=>{if(passed[id])return;passed[id]=true;document.getElementById(id).insertAdjacentHTML('beforeend','<p class="score">🎉 ¡Ejercicio completado! Ya puedes continuar · Exercise complete!</p>');refresh();ping({event:'passed',exercise:id,wrongAttempts:mis[id]||0})};
+function matchEx(id,pairs){const root=document.getElementById(id);let sel=null,done=0;
+const draw=()=>{const a=sh(pairs.map((p,i)=>i)),b=sh(pairs.map((p,i)=>i));root.innerHTML=`<div class="mcols"><div>${a.map(i=>`<button class="mb" data-s="l" data-i="${i}">${pairs[i][0]}</button>`).join('')}</div><div>${b.map(i=>`<button class="mb" data-s="r" data-i="${i}">${pairs[i][1]}</button>`).join('')}</div></div><p class="score"></p>`;sel=null;done=0};
+root.addEventListener('click',e=>{const b=e.target.closest('.mb');if(!b||b.classList.contains('ok'))return;
+if(b.dataset.s==='l'){root.querySelectorAll('.mb.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b;return}
+if(!sel)return;if(sel.dataset.i===b.dataset.i){sel.classList.remove('sel');sel.classList.add('ok');b.classList.add('ok');bEl(b);done++;sel=null;if(done===pairs.length){root.querySelector('.score').textContent='Excellent! You matched them all · ¡Excelente!';markPass(id)}}else{mis[id]=(mis[id]||0)+1;shake(sel);shake(b);sel.classList.remove('sel');sel=null}});
+eng[id]=draw;draw()}
+function mcEx(id,items){const root=document.getElementById(id);let score=0,fin=0;
+const draw=()=>{score=0;fin=0;root.innerHTML=items.map((it,i)=>`<div class="qb" data-i="${i}"><p class="qt">${i+1}. <span>${it.q.replace('___','<u>______</u>')}</span></p>${it.es?`<small>${it.es}</small>`:''}<div class="opts">${it.o.map(o=>`<button class="ob" data-o="${o}">${o}</button>`).join('')}</div></div>`).join('')+'<p class="score"></p>'};
+root.addEventListener('click',e=>{const b=e.target.closest('.ob');if(!b)return;const q=b.closest('.qb'),it=items[q.dataset.i];if(q.dataset.d)return;
+if(b.dataset.o===it.a){q.dataset.d=1;b.classList.add('ok');if(!q.dataset.m)score++;fin++;const full=it.q.replace('___',it.a);q.querySelector('.qt span').innerHTML=it.q.replace('___','<mark>'+it.a+'</mark>');q.insertAdjacentHTML('beforeend',`<div class="au" style="justify-content:flex-start">${ab(full)}</div>`);bEl(b);root.querySelector('.score').textContent=fin===items.length?`Score: ${score}/${items.length} · Great job!`:`Score: ${score}/${items.length}`;if(fin===items.length)markPass(id)}
+else{q.dataset.m=1;mis[id]=(mis[id]||0)+1;b.classList.add('bad');shake(b)}});
+eng[id]=draw;draw()}
+function ordEx(id,list,es){const root=document.getElementById(id);let st=[];
+const draw=()=>{st=list.map(s=>{const w=s.split(' ');return{t:s,b:sh(w),a:[],d:0,w:0,h:0}});root.innerHTML=st.map((s,i)=>`<div class="qb" data-i="${i}"></div>`).join('');st.forEach((s,i)=>one(i))};
+const one=i=>{const s=st[i],q=root.children[i];q.className='qb'+(s.d?' okq':'');q.innerHTML=`<p class="qt">${i+1}.</p><div class="ans">${s.a.map((w,k)=>`<button class="wc" data-f="a" data-k="${k}">${w}</button>`).join('')}</div><div class="bank">${s.b.map((w,k)=>`<button class="wc" data-f="b" data-k="${k}">${w}</button>`).join('')}</div>`+(s.h&&!s.d&&es&&es[s.t]?`<div class="hint" style="--c:#f2a14a;margin-top:10px"><b>💡 Pista · Hint</b><br><small>En español: «${es[s.t]}». Ordena las palabras en inglés para decir lo mismo.</small></div>`:'')+(s.d?`<div class="au" style="justify-content:flex-start">${ab(s.t)}</div>`:'')};
+root.addEventListener('click',e=>{const c=e.target.closest('.wc');if(!c)return;const q=c.closest('.qb'),i=+q.dataset.i,s=st[i];if(s.d)return;const k=+c.dataset.k;
+if(c.dataset.f==='b')s.a.push(s.b.splice(k,1)[0]);else s.b.push(s.a.splice(k,1)[0]);one(i);
+if(!s.b.length){if(s.a.join(' ')===s.t){s.d=1;one(i);bEl(root.children[i].querySelector('.ans'));if(st.every(x=>x.d))markPass(id)}else{mis[id]=(mis[id]||0)+1;s.w++;if(s.w>=2)s.h=1;shake(root.children[i].querySelector('.ans'));setTimeout(()=>{s.b=sh(s.a);s.a=[];one(i)},900)}}});
+eng[id]=draw;draw()}
+matchEx('m1',[["Andrés","he"],["Camila","she"],["The cat","it"],["María and Pedro","they"],["My brother and I","we"],["You and your friends","you"],["Yo","I"]]);
+mcEx('m2',[{q:"My mother ___ a very smart person.",o:["am","is","are"],a:"is"},{q:"I ___ happy today.",o:["am","is","are"],a:"am"},{q:"They ___ tall.",o:["am","is","are"],a:"are"},{q:"She ___ friendly.",o:["am","is","are"],a:"is"},{q:"We ___ excited about the trip.",o:["am","is","are"],a:"are"},{q:"My dog ___ a little chubby.",o:["am","is","are"],a:"is"},{q:"You ___ very nice.",o:["am","is","are"],a:"are"},{q:"Carlos and Ana ___ shy.",o:["am","is","are"],a:"are"}]);
+matchEx('m3',[["tall","alto(a)"],["shy","tímido(a)"],["brave","valiente"],["tired","cansado(a)"],["stubborn","terco(a)"],["cheerful","alegre"],["starving","muerto(a) de hambre"]]);
+ordEx('m4',["My brother is tall","She is very friendly","I am a little tired","The kids are naughty","We are excited about the trip","My grandfather is old"],{"My brother is tall":"Mi hermano es alto","She is very friendly":"Ella es muy amigable","I am a little tired":"Yo estoy un poco cansado(a)","The kids are naughty":"Los niños son traviesos","We are excited about the trip":"Nosotros estamos emocionados por el viaje","My grandfather is old":"Mi abuelo es viejo"});
+mcEx('m5',[{q:"A fireman goes into a fire. He is ___.",es:"Un bombero entra a un incendio.",o:["brave","shy","sleepy"],a:"brave"},{q:"Sofía does not talk to new people. She is ___.",es:"Sofía no habla con personas nuevas.",o:["outgoing","shy","funny"],a:"shy"},{q:"I did not eat all day. I am ___.",es:"No comí en todo el día.",o:["elegant","starving","sleepy"],a:"starving"},{q:"Juan paints and makes new things. He is ___.",es:"Juan pinta y hace cosas nuevas.",o:["quiet","creative","weak"],a:"creative"},{q:"My grandmother is 85 years old. She is ___.",es:"Mi abuela tiene 85 años.",o:["young","old","short"],a:"old"},{q:"The baby wants to go to bed. He is ___.",es:"El bebé quiere ir a la cama.",o:["sleepy","excited","strong"],a:"sleepy"},{q:"My teacher waits calmly for everyone. She is ___.",es:"Mi profesora espera con calma a todos.",o:["naughty","patient","annoyed"],a:"patient"}]);
+document.addEventListener('click',e=>{const r=e.target.closest('.rs[data-r]');if(r)eng[r.dataset.r]()});
+// audio buttons + card flip
+document.addEventListener('click',e=>{const a=e.target.closest('.ab');if(a){e.stopPropagation();say(a.dataset.t,+a.dataset.r);a.classList.remove('pulse');void a.offsetWidth;a.classList.add('pulse');return}
+const c=e.target.closest('.card');if(c){c.classList.toggle('flip');bEl(c)}},true);
+// writing
+const REPORT_URL=''; // optional: web endpoint (e.g. Google Apps Script) that receives events live
+let studentName='';
+const ping=o=>{if(!REPORT_URL||!studentName)return;try{const b=JSON.stringify(Object.assign({name:studentName,at:new Date().toISOString()},o));navigator.sendBeacon?navigator.sendBeacon(REPORT_URL,b):fetch(REPORT_URL,{method:'POST',mode:'no-cors',body:b})}catch(e){}};
+const WS=secs.length-1,away={on:false,t0:0,sec:0,log:[],pastes:0},ta=[w1,w2];
+const nm=t=>t.trim()?t.trim().split(/\s+/).length:0;
+const cnt=()=>{document.getElementById('wc').textContent=`Words: ${nm(w1.value)} + ${nm(w2.value)}`};
+const dkey=id=>'ova-be|'+studentName.toLowerCase()+'|'+id;
+const wLeaves=()=>away.log.filter(x=>x.sec===WS);
+const updAway=()=>{document.getElementById('awn').textContent=wLeaves().length+(away.on&&cur===WS?1:0)};
+ta.forEach(t=>{t.oninput=()=>{try{localStorage.setItem(dkey(t.id),t.value)}catch(e){}cnt()};
+t.addEventListener('paste',e=>{e.preventDefault();away.pastes++;document.getElementById('pn').textContent='🚫 Pegar está desactivado · Pasting is off ('+away.pastes+')';shake(document.getElementById('aw'))});
+t.addEventListener('drop',e=>e.preventDefault())});
+const loadDrafts=()=>{ta.forEach(t=>{try{t.value=localStorage.getItem(dkey(t.id))||''}catch(e){}});cnt()};
+const leave=()=>{if(!studentName||away.on)return;away.on=true;away.t0=Date.now();away.sec=cur;updAway()};
+const back=()=>{if(!away.on)return;away.on=false;const sec=Math.round((Date.now()-away.t0)/1000);away.log.push({sec:away.sec,s:sec,at:new Date(away.t0).toLocaleTimeString()});updAway();ping({event:'left_page',inWriting:away.sec===WS,seconds:sec})};
+document.addEventListener('visibilitychange',()=>document.hidden?leave():back());
+window.addEventListener('blur',leave);window.addEventListener('focus',back);
+const names=['Ex 1 Pronouns','Ex 2 Am/is/are','Ex 3 English-Español','Ex 4 Order the words','Ex 5 Best word'];
+const report=()=>{const L=['OVA: Describing People – Vocabulary & Verb to Be','Student / Estudiante: '+studentName,'Date: '+new Date().toLocaleString(),'','EXERCISES'];
+names.forEach((t,i)=>L.push(t+': '+(passed['m'+(i+1)]?'COMPLETED':'not completed')+' · wrong attempts: '+(mis['m'+(i+1)]||0)));
+const wl=wLeaves();L.push('','WRITING','Left the page while writing: '+wl.length+' time(s), '+wl.reduce((a,x)=>a+x.s,0)+' s away'+(wl.length?' → '+wl.map(x=>x.at+' ('+x.s+'s)').join(', '):''),'Left the page in other sections: '+(away.log.length-wl.length),'Paste attempts blocked: '+away.pastes,'Words: '+nm(w1.value)+' + '+nm(w2.value),'','About me:',w1.value,'','About my family member or friend:',w2.value);return L.join('\n')};
+const copy=(t,btn)=>{const o=btn.textContent,ok=()=>{btn.textContent='Copied! · ¡Copiado!';setTimeout(()=>btn.textContent=o,1800)},fb=()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()};try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}};
+document.getElementById('lis').onclick=()=>say((w1.value+'. '+w2.value).trim()||'Write something first',.6);
+document.getElementById('cop').onclick=function(){copy('About me:\n'+w1.value+'\n\nAbout my family member or friend:\n'+w2.value,this)};
+document.getElementById('rdl').onclick=()=>{const r=report();ping({event:'report',report:r});document.getElementById('rep').style.display='block';document.getElementById('rep').textContent=r;try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r],{type:'text/plain'}));a.download='reporte-'+studentName.replace(/\s+/g,'_')+'.txt';document.body.appendChild(a);a.click();a.remove()}catch(e){}};
+window.addEventListener('pagehide',()=>ping({event:'close',report:report()}));
+// name gate
+const gate=document.getElementById('gate'),gn=document.getElementById('gname');
+const begin=()=>{const v=gn.value.trim().replace(/\s+/g,' ');if(v.split(' ').filter(x=>x.length>1).length<2){document.getElementById('gerr').textContent='Escribe nombre y apellido · Write first and last name';shake(gn);return}studentName=v;gate.remove();document.getElementById('who').textContent='👤 '+v;loadDrafts();ping({event:'start'})};
+document.getElementById('gbtn').onclick=begin;gn.onkeydown=e=>{if(e.key==='Enter')begin()};gn.focus();
+// hero art + entrance
+const ray=(x,y,r)=>[...Array(8)].map((_,i)=>{const a=i*Math.PI/4,c=Math.cos(a),s=Math.sin(a);return L(`M${x+c*(r+4)} ${y+s*(r+4)}L${x+c*(r+10)} ${y+s*(r+10)}`,'#f59e0b')}).join('');
+const sun=ray(32,32,13)+Ci(32,32,13,'#ffd54f')+Ci(28,30,1.2,D)+Ci(36,30,1.2,D)+L("M28 36Q32 40 36 36");
+const cloud=P("M18 42a9 9 0 0 1 0-18a13 13 0 0 1 25-3a10 10 0 0 1 3 21Z",'#fff');
+document.getElementById('hero').insertAdjacentHTML('beforeend',`<span class="sp" style="left:5%;top:14px">✨</span><span class="sp" style="right:6%;top:26px;animation-delay:.6s">⭐</span><span class="sp" style="left:9%;bottom:20px;animation-delay:1s">💬</span><span class="sp" style="right:9%;bottom:30px;animation-delay:.3s">💖</span><div class="crowd">${['cheerful','shy','brave','funny','excited'].map((k,i)=>`<div class="bub" style="animation-delay:${i*.25}s">${svg(I[k])}</div>`).join('')}</div>`);
+const anim=document.querySelectorAll('.card,.tile');anim.forEach(el=>el.classList.add('pre'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.style.animationDelay=([...el.parentNode.children].indexOf(el)%8*.06)+'s';el.classList.remove('pre');el.classList.add('in');el.addEventListener('animationend',()=>{el.classList.remove('in');el.style.animationDelay=''},{once:true});io.unobserve(el)}}),{threshold:.1});
+anim.forEach(c=>io.observe(c));
+refresh();go(0);
+</script>
+</body>
+</html>
